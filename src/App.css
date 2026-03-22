@@ -1,0 +1,18 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 20px;
+  box-sizing: border-box;
+  background: #e8eaf6;
+}
+
+.todo-container {
+  width: 100%;
+  max-width: 500px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(92, 107, 192, 0.15);
+  overflow: hidden;
+}

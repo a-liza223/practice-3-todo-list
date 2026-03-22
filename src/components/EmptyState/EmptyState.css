@@ -1,0 +1,25 @@
+.empty-state {
+  padding: 60px 20px;
+  text-align: center;
+  color: #999;
+}
+
+.empty-icon {
+  font-size: 3rem;
+  display: block;
+  margin-bottom: 12px;
+  opacity: 0.5;
+}
+
+.empty-state p {
+  margin: 0;
+  font-size: 1rem;
+  color: #666;
+}
+
+.empty-hint {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #aaa;
+}
